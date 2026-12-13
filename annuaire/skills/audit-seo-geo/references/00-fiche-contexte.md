@@ -27,7 +27,7 @@ Les réponses à la question 6 donnent l'intention, pas l'accord final : chaque 
 
 ## Modèle de fiche contexte
 
-Remplir après l'accueil, puis proposer de l'enregistrer (document de projet, fichier `contexte-site.md` à côté des fichiers du site, ou mémoire).
+Remplir après l'accueil, puis proposer de l'enregistrer (document de projet, fichier `contexte-site` (fichier Markdown) à côté des fichiers du site, ou mémoire).
 
 ```markdown
 # Contexte SEO de <domaine>
