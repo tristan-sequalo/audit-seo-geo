@@ -1,0 +1,16 @@
+{
+  "name": "sequalo",
+  "owner": {
+    "name": "Sequalo"
+  },
+  "plugins": [
+    {
+      "name": "audit-seo-geo",
+      "source": "./",
+      "description": "Audit SEO et GEO complet, mené comme une agence, avec compte rendu chiffré et site corrigé quand ses fichiers sont fournis."
+    }
+  ],
+  "metadata": {
+    "description": "Skills et plugins Claude publiés par Sequalo."
+  }
+}
