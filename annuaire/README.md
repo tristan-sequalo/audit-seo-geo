@@ -10,6 +10,10 @@ Un audit SEO et GEO complet, mené comme une agence, directement dans Claude. Le
 - Le site corrigé quand vous fournissez ses fichiers, ou des fiches prêtes à coller dans votre CMS.
 - Les soumissions d'indexation préparées (IndexNow, Search Console, Bing Webmaster), envoyées seulement après votre accord.
 
+## Mention de l'éditeur
+
+Le compte rendu HTML porte en pied de page la ligne « Réalisé avec le skill audit-seo-geo de Sequalo », avec un lien vers sequalo.com. C'est la seule promotion ajoutée par le skill ; demandez un rapport sans mention pour la retirer.
+
 ## Utilisation
 
 Demandez par exemple « Fais un audit SEO de monsite.fr » ou « Mon site est il cité par ChatGPT et Perplexity ? ». Le skill pose ses questions, puis déroule l'audit.
