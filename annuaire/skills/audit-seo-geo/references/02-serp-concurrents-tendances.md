@@ -2,9 +2,7 @@
 
 ## Google Trends
 
-Adresse de comparaison (5 termes au plus, pays et période) :
-`https://trends.google.fr/trends/explore?date=today%203-m&geo=FR&q=terme1,terme2,terme3&hl=fr`
-(12 mois : `date=today%2012-m`).
+Dans Google Trends, Explorer : 5 termes au plus, pays France, période de 3 mois puis de 12 mois.
 
 - Choisir 5 termes tête du marché, issus des clusters de la Search Console et des offres du client.
 - Lire les moyennes sur une capture d'écran (les barres « Moyenne » à gauche du graphique). La lecture du texte de la page ne donne la série chiffrée que pour un terme seul.
@@ -13,8 +11,7 @@ Adresse de comparaison (5 termes au plus, pays et période) :
 
 ## Lire une SERP
 
-Pour chaque cluster prioritaire (5 à 10), ouvrir
-`https://www.google.fr/search?q=REQUETE&hl=fr&gl=fr&pws=0&num=10`
+Pour chaque cluster prioritaire (5 à 10), faire la recherche sur Google en français, pays France, sans personnalisation (navigation privée de préférence), 10 résultats,
 puis relever dans la page (top organique, questions « Autres questions posées », présence d'un aperçu IA).
 
 - Bandeau de consentement : choisir l'option la plus protectrice (« Tout refuser »).
@@ -29,7 +26,7 @@ Règle de décision : si notre page a déjà le format dominant, on l'optimise ;
 
 1. Repérer les domaines qui reviennent dans plusieurs SERP : ce sont les vrais concurrents de contenu, pas forcément les concurrents commerciaux.
 2. Ouvrir les 3 premières pages des clusters clés et relever dans la page : titre, volume de texte, types JSON-LD, dates, plan H1 à H3, tableaux, FAQ.
-3. Lire le sitemap du concurrent (celui indiqué dans son robots.txt, sinon `https://domaine/sitemap.xml` ; suivre l'index de sitemaps des CMS, avec la lecture du texte de la page ou l'outil de lecture web) pour inventorier ses contenus. Regrouper les adresses par thème et lister les thèmes qu'il couvre et que le site audité ne couvre pas, pondérés par les impressions Search Console et par Trends.
+3. Lire le sitemap du concurrent (celui indiqué dans son robots.txt, sinon le fichier sitemap.xml à la racine de son domaine ; suivre l'index de sitemaps des CMS, avec la lecture du texte de la page ou l'outil de lecture web) pour inventorier ses contenus. Regrouper les adresses par thème et lister les thèmes qu'il couvre et que le site audité ne couvre pas, pondérés par les impressions Search Console et par Trends.
 4. Rester raisonnable : quelques pages par concurrent, lecture humaine, pas d'aspiration de site.
 
 ## Ce qui sort de cette phase

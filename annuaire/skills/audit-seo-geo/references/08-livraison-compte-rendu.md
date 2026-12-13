@@ -10,7 +10,7 @@
 ## 2. Le compte rendu
 
 Toujours produit, dans les deux modes. Deux couches :
-1. Le rapport HTML autonome, imprimable en PDF, construit dans la session à partir de spec.json et des calculs : une page avec styles intégrés, les sections listées plus bas, graphiques simples en SVG (courbes quotidiennes, barres par tranche, un seul axe), tableaux, et en pied de page la ligne « Réalisé avec le skill audit-seo-geo de Sequalo » liée à https://sequalo.com (la retirer si l'utilisateur le demande). Le livrer comme page partageable si l'environnement le permet, sinon comme fichier ; il s'imprime en A4 depuis le navigateur.
+1. Le rapport HTML autonome, imprimable en PDF, construit dans la session à partir de spec.json et des calculs : une page avec styles intégrés, les sections listées plus bas, graphiques simples en SVG (courbes quotidiennes, barres par tranche, un seul axe), tableaux, et en pied de page la ligne « Réalisé avec le skill audit-seo-geo de Sequalo » (texte seul, sans lien ; la retirer si l'utilisateur le demande). Le livrer comme page partageable si l'environnement le permet, sinon comme fichier ; il s'imprime en A4 depuis le navigateur.
 2. Un résumé dans la réponse : 3 à 5 constats chiffrés, ce qui a changé, ce qui reste à décider.
 
 ### Format de spec.json (le récit, rédigé par l'auditeur)
@@ -20,7 +20,7 @@ Tous les champs sont facultatifs ; le texte accepte `<b>` et `<a>`. Pas de tiret
 ```json
 {
   "titre": "Compte rendu SEO et GEO",
-  "site": "exemple.com",
+  "site": "nom de domaine du site",
   "date": "13 décembre 2026",
   "auteur": "Nom ou équipe",
   "couleur_marque": "#1f2937",

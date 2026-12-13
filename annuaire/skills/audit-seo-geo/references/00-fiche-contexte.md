@@ -20,7 +20,7 @@ Si l'utilisateur choisit « site corrigé » sans avoir joint les fichiers, lui 
 | # | Question | Quand la poser | Type | Choix |
 |---|---|---|---|---|
 | 5 | Règles de rédaction et auteurs à faire apparaître (nom, fonction, profil public) ? | Mode livraison ou fiches CMS | texte libre | |
-| 6 | Qu'est ce que je peux faire en votre nom pendant l'audit ? (je vous redemanderai la liste exacte avant chaque action) | Navigateur disponible | choix multiples | Télécharger l'export de la Search Console · Interroger ChatGPT, Gemini et Perplexity avec vos comptes (panel GEO) · Soumettre les URL à l'indexation après mise en ligne |
+| 6 | Qu'est ce que je peux faire en votre nom pendant l'audit ? (je vous redemanderai la liste exacte avant chaque action) | Navigateur disponible | choix multiples | Récupérer l'export de la Search Console · Interroger ChatGPT, Gemini et Perplexity avec vos comptes (panel GEO) · Soumettre les URL à l'indexation après mise en ligne |
 | 7 | Y a t il eu des mises en ligne ou des refontes récentes (dates) ? | Toujours utile, sinon les lire dans l'historique | texte libre | |
 
 Les réponses à la question 6 donnent l'intention, pas l'accord final : chaque action reste confirmée au moment de la faire, liste à l'appui.

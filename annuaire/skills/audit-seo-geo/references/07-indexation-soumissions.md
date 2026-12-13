@@ -23,12 +23,12 @@ Toutes les soumissions sont des actions faites au nom du client : présenter la 
 2. Lister les URL touchées : entre deux versions du site, pages nouvelles et modifiées, URL lues dans les canoniques, pages noindex écartées ; sinon, URL du sitemap dont lastmod est récent.
 3. Proposer à l'utilisateur, en une seule question qui liste les URL : IndexNow pour toutes, demande d'indexation Google pour les nouvelles pages prioritaires (5 au plus), resoumission du sitemap si le nombre d'URL a changé, envoi d'URL Bing en option. Proposer aussi, si le site publie souvent, d'automatiser IndexNow au déploiement.
 4. Après accord :
-   - IndexNow : pour chaque URL, ouvrir dans le navigateur https://api.indexnow.org/indexnow?url=URL&key=CLE, ou envoyer la liste en une requête POST JSON si le réseau de la session le permet. Réponse attendue 200 ou 202 ; 403 signifie que le fichier de clé n'est pas en ligne.
+   - IndexNow : pour chaque URL, ouvrir dans le navigateur l'adresse de soumission d'IndexNow avec l'URL et la clé en paramètres, ou envoyer la liste en une requête POST JSON si le réseau de la session le permet. Réponse attendue 200 ou 202 ; 403 signifie que le fichier de clé n'est pas en ligne.
    - Search Console : inspection de l'URL, puis « Demander l'indexation », une URL à la fois, dans l'ordre de priorité.
    - Sitemap : rapport Sitemaps, resoumettre, vérifier la date de lecture et le nombre d'URL découvertes.
    - Bing : rubrique Envoi d'URL, coller la liste (ne jamais recopier de clé API dans un fichier ni dans le compte rendu).
 5. Consigner dans le compte rendu (section Indexation) : système, URL, date, réponse.
-6. Contrôler à J+3 et J+7 : inspection d'URL Google (indexée ou non), Site Explorer et inspection Bing, `site:domaine.com/chemin` sur bing.com.
+6. Contrôler à J+3 et J+7 : inspection d'URL Google (indexée ou non), Site Explorer et inspection Bing, une recherche site: sur le chemin de la page dans Bing.
 
 ## Créer une clé IndexNow si le site n'en a pas
 

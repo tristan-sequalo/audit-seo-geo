@@ -56,11 +56,11 @@ Plateformes, dans le navigateur de l'utilisateur et avec ses comptes :
 
 | Plateforme | Accès |
 |---|---|
-| Google AI Mode | `https://www.google.com/search?udm=50&q=REQUETE` |
-| Gemini | `https://gemini.google.com/app` |
-| ChatGPT (recherche activée) | `https://chatgpt.com/` |
-| Perplexity | `https://www.perplexity.ai/search?q=REQUETE` |
-| Copilot | `https://copilot.microsoft.com/` |
+| Google AI Mode | mode IA de la recherche Google |
+| Gemini | application web Gemini |
+| ChatGPT (recherche activée) | application web ChatGPT |
+| Perplexity | application web Perplexity |
+| Copilot | application web Copilot |
 
 - Ces requêtes passent par les comptes de l'utilisateur : présenter la liste et obtenir son accord une fois avant de les lancer.
 - Une plateforme non connectée est sautée, sans saisir d'identifiants.

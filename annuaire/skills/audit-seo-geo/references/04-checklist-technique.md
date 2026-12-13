@@ -35,14 +35,14 @@ Ouvrir une page du site dans Chrome et contrôler chaque URL du sitemap (trouvé
 - (S) FAQPage : autant de questions balisées que de questions visibles
 - BreadcrumbList sur les pages profondes, Service pour les offres, HowTo pour les tutoriels
 - Google ne montre plus les résultats enrichis FAQ et HowTo pour la plupart des sites : ces balisages restent utiles pour la compréhension par les machines, sans promettre d'affichage enrichi
-- Valider un gabarit nouveau ou modifié avec le test des résultats enrichis (`https://search.google.com/test/rich-results?url=…`) et `https://validator.schema.org/`
+- Valider un gabarit nouveau ou modifié avec le test des résultats enrichis de Google et le validateur officiel de Schema
 
 ## Médias
 - (S) Images avec alt, width et height ; images introuvables ; images de plus de 300 Ko
 - Formats modernes (WebP, AVIF) pour les images de contenu, chargement différé sous la ligne de flottaison
 
 ## Performance
-- PageSpeed Insights en mobile pour l'accueil et les 3 pages qui ont le plus d'impressions : `https://pagespeed.web.dev/analysis?url=…&form_factor=mobile`, ou l'API sans clé ouverte dans Chrome puis lue dans le texte de la page : `https://www.googleapis.com/pagespeedonline/v5/runPagespeed?url=…&strategy=mobile`
+- PageSpeed Insights en mobile pour l'accueil et les 3 pages qui ont le plus d'impressions, ou son API publique sans clé ouverte dans le navigateur puis lue dans le texte de la page
 - Cibles : LCP ≤ 2,5 s, INP ≤ 200 ms, CLS ≤ 0,1. Comparer aux données réelles du rapport Core Web Vitals
 - Polices préchargées, ressources statiques en cache long (Netlify : fichier _headers), JavaScript limité sur les pages de contenu
 

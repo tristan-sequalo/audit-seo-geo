@@ -12,7 +12,7 @@ Un audit SEO et GEO complet, mené comme une agence, directement dans Claude. Le
 
 ## Mention de l'éditeur
 
-Le compte rendu HTML porte en pied de page la ligne « Réalisé avec le skill audit-seo-geo de Sequalo », avec un lien vers sequalo.com. C'est la seule promotion ajoutée par le skill ; demandez un rapport sans mention pour la retirer.
+Le compte rendu HTML porte en pied de page la ligne « Réalisé avec le skill audit-seo-geo de Sequalo ». C'est la seule promotion ajoutée par le skill ; demandez un rapport sans mention pour la retirer.
 
 ## Utilisation
 
@@ -26,10 +26,6 @@ Cette version de l'annuaire ne contient pas de scripts : Claude fait les calculs
 
 Soumettre des URL, télécharger un export, interroger des IA avec vos comptes. Il ne saisit jamais de mot de passe et n'utilise aucune technique manipulatrice.
 
-## À propos de Sequalo
-
-Sequalo automatise les tâches répétitives et intègre l'IA dans les process des entreprises. [sequalo.com](https://sequalo.com/?utm_source=audit-seo-geo&utm_medium=annuaire)
-
 ## Services externes et données
 
 Le skill ne transmet rien à Sequalo. Avec l'accord explicite de l'utilisateur, à chaque fois, il peut :
@@ -39,5 +35,9 @@ Le skill ne transmet rien à Sequalo. Avec l'accord explicite de l'utilisateur, 
 - consulter Google, Bing, Google Trends et PageSpeed Insights, et lire les pages publiques des concurrents.
 
 Les données lues (statistiques Search Console, pages du site) restent dans la session Claude de l'utilisateur.
+
+## À propos de Sequalo
+
+Sequalo automatise les tâches répétitives et intègre l'IA dans les process des entreprises. [sequalo.com](https://sequalo.com/?utm_source=audit-seo-geo&utm_medium=annuaire)
 
 Licence MIT, Sequalo SAS.
