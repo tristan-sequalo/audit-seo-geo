@@ -1,0 +1,9 @@
+{
+  "name": "audit-seo-geo",
+  "displayName": "Audit SEO et GEO",
+  "version": "1.0.0",
+  "description": "Audit SEO et GEO complet, mené comme une agence : accueil qui recueille les infos du site, Search Console et Bing lus dans le navigateur, SERP, concurrents, présence dans les réponses des IA, audit technique, statistiques, compte rendu chiffré et site corrigé quand ses fichiers sont fournis.",
+  "author": { "name": "Sequalo", "url": "https://sequalo.com" },
+  "homepage": "https://sequalo.com",
+  "keywords": ["seo", "geo", "audit", "search-console", "bing", "indexnow", "ia", "francais"]
+}
