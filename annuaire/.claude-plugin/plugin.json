@@ -1,0 +1,11 @@
+{
+  "name": "audit-seo-geo",
+  "displayName": "Audit SEO et GEO",
+  "version": "1.0.0",
+  "description": "Audit SEO et GEO complet, mené comme une agence : questions d'accueil sur le site, Search Console et Bing lus dans le navigateur, SERP, concurrents, présence dans les réponses des IA, contrôle technique, statistiques et compte rendu chiffré. Version sans scripts ; version complète sur GitHub.",
+  "author": { "name": "Sequalo", "url": "https://sequalo.com" },
+  "homepage": "https://sequalo.com",
+  "keywords": ["seo", "geo", "audit", "search-console", "bing", "indexnow", "ia", "francais"],
+  "license": "MIT",
+  "repository": "https://github.com/tristan-sequalo/audit-seo-geo"
+}
