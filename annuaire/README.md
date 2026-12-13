@@ -26,4 +26,14 @@ Soumettre des URL, télécharger un export, interroger des IA avec vos comptes. 
 
 Sequalo automatise les tâches répétitives et intègre l'IA dans les process des entreprises. [sequalo.com](https://sequalo.com/?utm_source=audit-seo-geo&utm_medium=annuaire)
 
+## Services externes et données
+
+Le skill ne transmet rien à Sequalo. Avec l'accord explicite de l'utilisateur, à chaque fois, il peut :
+- envoyer la liste des URL du site à IndexNow (api.indexnow.org), qui la partage avec Bing, Yandex, Seznam, Naver et Yep ;
+- demander l'indexation d'URL dans Google Search Console et Bing Webmaster Tools, depuis le compte de l'utilisateur ;
+- poser des questions types à ChatGPT, Gemini, Perplexity, Copilot et Google AI Mode pour mesurer la présence du site dans leurs réponses ;
+- consulter Google, Bing, Google Trends et PageSpeed Insights, et lire les pages publiques des concurrents.
+
+Les données lues (statistiques Search Console, pages du site) restent dans la session Claude de l'utilisateur.
+
 Licence MIT, Sequalo SAS.
