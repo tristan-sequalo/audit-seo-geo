@@ -1,9 +1,9 @@
 {
   "name": "audit-seo-geo",
   "displayName": "Audit SEO et GEO",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Audit SEO et GEO complet, mené comme une agence : questions d'accueil sur le site, Search Console et Bing lus dans le navigateur, SERP, concurrents, présence dans les réponses des IA, contrôle technique, statistiques et compte rendu chiffré. Le compte rendu HTML porte en pied de page une mention promotionnelle de Sequalo, l'éditeur du skill ; elle se retire sur simple demande. Version sans scripts.",
-  "author": { "name": "Sequalo", "url": "https://sequalo.com" },
+  "author": { "name": "Sequalo" },
   "homepage": "https://sequalo.com",
   "keywords": ["seo", "geo", "audit", "search-console", "bing", "indexnow", "ia", "francais"],
   "license": "MIT"
