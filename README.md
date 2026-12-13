@@ -68,6 +68,10 @@ Exemple complet, sur un site et des données fictifs : [exemple/rapport-demo-ate
 
 Le skill tourne dans votre session Claude. Aucune donnée n'est envoyée à Sequalo. Le compte rendu porte en pied de page une mention discrète du skill ; demandez un rapport sans mention pour la retirer.
 
+## Licence
+
+MIT, Sequalo SAS. Une version sans scripts, publiée dans l'annuaire de Claude, se trouve dans le dossier `annuaire/`.
+
 ## À propos de Sequalo
 
 Sequalo automatise les tâches répétitives et intègre l'IA dans les process des entreprises (Claude, ChatGPT, n8n, Make). [sequalo.com](https://sequalo.com/?utm_source=audit-seo-geo&utm_medium=github)
